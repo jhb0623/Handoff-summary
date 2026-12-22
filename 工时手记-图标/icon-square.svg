@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="9" y1="4" x2="55" y2="61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2E6A5A"/>
+      <stop offset="0.55" stop-color="#1F4D43"/>
+      <stop offset="1" stop-color="#12352E"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="29" y1="13" x2="48" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F29B5D"/>
+      <stop offset="1" stop-color="#D86C38"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="38" y1="35" x2="53" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9D58D"/>
+      <stop offset="1" stop-color="#E9B257"/>
+    </linearGradient>
+    <clipPath id="tile">
+      <rect width="64" height="64" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <rect width="64" height="64" fill="url(#bg)"/>
+
+  <g clip-path="url(#tile)">
+    <circle cx="32" cy="31.5" r="27.5" fill="none" stroke="#FFF7E9" stroke-opacity=".07" stroke-width=".7"/>
+    <circle cx="32" cy="31.5" r="32.5" fill="none" stroke="#FFF7E9" stroke-opacity=".05" stroke-width="1.6"/>
+    <circle cx="11" cy="7" r="25" fill="#FFF7E9" opacity=".045"/>
+    <path d="M54 0C45 4 41 11 40 20" fill="none" stroke="#F4C777" stroke-opacity=".12" stroke-width="1" stroke-linecap="round"/>
+  </g>
+
+  <circle cx="29.7" cy="31.1" r="17.7" fill="#0B2621" opacity=".2"/>
+  <circle cx="29.4" cy="30.8" r="17.6" fill="#FFF8EC"/>
+  <path d="M29.4 13.2A17.6 17.6 0 0 1 47 30.8H29.4Z" fill="url(#amber)"/>
+
+  <g fill="#1F4D43" opacity=".28">
+    <circle cx="29.4" cy="46.1" r=".95"/>
+    <circle cx="14.1" cy="30.8" r=".95"/>
+    <circle cx="29.4" cy="15.5" r=".85"/>
+  </g>
+
+  <path d="M29.4 30.8L22.7 26.4" fill="none" stroke="#1F4D43" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M29.4 30.8L37.3 25.6" fill="none" stroke="#1F4D43" stroke-width="2.1" stroke-linecap="round"/>
+  <circle cx="29.4" cy="30.8" r="2.2" fill="#1F4D43"/>
+  <circle cx="29.4" cy="30.8" r=".8" fill="#FFF8EC"/>
+
+  <circle cx="45.5" cy="45.5" r="11.8" fill="url(#gold)" stroke="#173B33" stroke-width="2.2"/>
+  <circle cx="45.5" cy="45.5" r="9.35" fill="none" stroke="#FFF3D8" stroke-opacity=".45" stroke-width=".6"/>
+
+  <g fill="none" stroke="#1F4D43" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M41 40.2L45.5 45.2L50 40.2"/>
+    <path d="M45.5 45.2V51.3"/>
+    <path d="M41.9 46.7H49.1"/>
+    <path d="M41.9 49.2H49.1"/>
+  </g>
+</svg>
